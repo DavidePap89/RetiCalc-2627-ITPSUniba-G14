@@ -69,7 +69,7 @@ int main(int argc, char *argv[]) {
     }
 #endif
 
-    // CREAZIONE DELLA SOCKET (UDP: SOCK_DGRAM, niente listen() ne' accept())
+    // CREAZIONE DELLA SOCKET 
     int MySocket;
     MySocket = socket(PF_INET, SOCK_DGRAM, IPPROTO_UDP);
     if (MySocket < 0) {
