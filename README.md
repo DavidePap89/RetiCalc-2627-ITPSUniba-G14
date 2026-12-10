@@ -6,3 +6,7 @@ scrivere il codice, mentre per testare il funzionamento client/server ho usato i
 comportava alla chiusura prematura del progetto, problema della mia macchina).
 
 Per testare il funzionamento server/client TCP ho usato come indirizzo IP 127.0.0.1 e come porta 27015 (default)
+
+
+Per i progetti UDP, è stato usato lo stesso sistema operativo ed Eclipse per scrivere il codice.
+
